@@ -5,7 +5,6 @@
 | *Date:* |18/11/26 | *Batch / Section:* |26ODJ150 |
 
 ---
-
 ## AIM
 
 To study the Zener diode as a voltage regulator and to obtain its line regulation and load regulation characteristics.
